@@ -1,0 +1,7 @@
+#editor {
+  width: 100%;
+  min-height: 300px;
+  border: 1px solid #ccc;
+  padding: 12px;
+  font-family: 'Courier New', Courier, monospace, sans-serif;
+}
